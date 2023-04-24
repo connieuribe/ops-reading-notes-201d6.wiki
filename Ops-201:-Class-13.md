@@ -8,7 +8,7 @@ In 1999 virtualization was popularized by VMWare when they introduced cheap inte
 The image below shows the main differences between a traditional and virtual architecture. 
 ![Amin difference](https://www.joe0.com/wp-content/uploads/2017/06/word-image-2.png)
 
-Amazon IaaS stand s for Ifrastructure as a Service. "A good example of the virtualization of Amazon AWS services is Amazon Elastic Compute Cloud (EC2). The image below shows the structure of EC2."[source](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/).
+Amazon IaaS stand s for Infrastructure as a Service. "A good example of the virtualization of Amazon AWS services is Amazon Elastic Compute Cloud (EC2). The image below shows the structure of EC2."[source](https://www.joe0.com/2017/06/11/importance-of-virtualization-in-the-amazon-ec2-cloud/).
 
 ![AWS](https://www.joe0.com/wp-content/uploads/2017/06/word-image-3.png)
 
